@@ -1,0 +1,23 @@
+/* 🔹 Account Card */
+.account-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+.account-card h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #004080;
+}
+
+.account-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}

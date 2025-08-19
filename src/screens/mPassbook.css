@@ -1,0 +1,60 @@
+/* 🔹 Passbook Card */
+.passbook-card {
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 14px;
+  box-shadow: 0px 6px 14px rgba(0,0,0,0.12);
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.passbook-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #003366;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.txn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #ddd;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #222;
+  transition: background 0.2s ease;
+}
+
+.txn:hover {
+  background: #f9f9f9;
+}
+
+.txn.credit {
+  color: #2e7d32; /* strong green */
+  font-weight: 600;
+}
+
+.txn.debit {
+  color: #d32f2f; /* strong red */
+  font-weight: 600;
+}
+
+.txn:last-child {
+  border-bottom: none;
+}
+
+.txn .date {
+  font-size: 0.85rem;
+  color: #666;
+  margin-right: 10px;
+}
